@@ -1,0 +1,124 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.inicio{
+    display: flex;
+    background-color: #ffe600;
+    justify-content: center;
+    padding-top: 5px;
+
+}
+.menu{
+    display: flex;
+    justify-content: center;
+    background-color: #ffe600;
+    padding: 20px;
+    margin-left: -250px;
+}
+
+.menu a{
+    text-decoration: none;
+    margin-left: 15px;
+}
+.logo{
+    margin-right: 40px;
+    height: 40px;
+    width: 150px;
+}
+.busca{
+    height: 40px;
+    width: 600px;
+}
+
+.meli{
+    margin-left: 40px;
+    width: 390px;
+    height: 40px;
+}
+.play{
+    width: 100%;
+    height: auto;
+    display: block;
+    position: absolute;
+}
+.ad{
+    width: 185px;
+    height: 300px;
+    background-color:whitesmoke;
+    margin-left: 10px;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+.caixa{
+    z-index: 1;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    height: 75vh;
+
+
+}
+
+.ad img{
+    width: 150px;
+}
+
+.desc{
+    height: 80px;
+    text-align: center;
+}
+
+.botao{
+    background-color:rgb(158, 210, 247) ;
+    color: blue;
+    width: 150px;
+    text-align: center;
+}
+
+.fundo{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    height: 100vh;
+    background-color: #cecece;
+}
+
+.produtos{
+
+    display: flex;
+    width: 50%;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.caixa2{
+    background-color: white;
+    width: 200px;
+    height: 300px;
+    margin-left: 20px;
+    margin-top: 20px;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.oferta{
+    background-color: rgb(55, 48, 249);
+    color: rgb(255, 255, 255);
+}
+
+.full{
+    display: flex;
+}
+
+.gratis{
+    background-color: rgb(191, 243, 191);
+    color: green;
+}
